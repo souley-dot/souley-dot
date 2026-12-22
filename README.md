@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋,je suis Souleymane DIALLO.</h1>
-<h3 align="center">Je suis passionné par développement web et logiciel.</h3>
+<h3 align="center">Je suis passionné par le développement web et logiciel.</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
